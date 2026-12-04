@@ -15,3 +15,7 @@ Node22.23.5or later. In `websites`: `npm ci`, `npm test`, `npm run lint`, `npx a
 `release-mode.json` explicitly selects production. Every production Astro build runs the recursive source/recency/country/count/exact-content-review gate before creating routes. The ledger records the actual automated review method. A reviewer label alone cannot publish a guide. Edits change the content hash and fail production builds until reviewed again.
 
 Origin: https://service-reader-staging.onrender.com/ . This free Render hostname retains its original staging name. The30guide release is live; dated deployment and verification evidence is in LAUNCH.md.
+
+## Run with Docker
+
+`docker compose up --build` builds the Astro site (multi-stage: Node build, then nginx) and serves it on http://localhost:8080. The image build is tested in CI on every push (see the `docker` workflow).
